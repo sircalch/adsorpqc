@@ -56,3 +56,6 @@ adsorpqc_demo_output/
 
 # MkDocs build output
 site/
+# raw RASPA3 runs of the Dec 2026 revision are shipped zipped (validation/results/revision_snapshots_2026-12_outputs.zip)
+validation/revision_snapshots_2026-12/
+validation/_tmp_co2_orig/
