@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.3 (2026-12-15)
+
+Archive release. No change to the package code or to the numerical methods.
+
+### Added
+- The validation material produced for the peer-review revision of the accompanying article, now archived with its own DOI: the repeated RASPA3 runs, the isosteric-heat fluctuation check, the normality and N/U distribution analyses, the IAST versus mixed-Langmuir comparison, the Henry-route comparison, the scripts that generate the revision figures and tables (`validation/revision_*.py`, `validation/make_fig1_system.py`) and the raw outputs (`validation/results/revision_snapshots_2026-12_outputs.zip`).
+
 ## 1.2.2 (2026-11-20)
 
 ### Changed
